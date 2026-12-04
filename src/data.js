@@ -31,6 +31,21 @@ export const projects = [
     code: "https://github.com/mdeleon6/tracking-plan-auditor",
   },
   {
+    title: "GA4 funnel report (Power BI)",
+    question: "What does one broken tracking event do to a funnel dashboard?",
+    answer:
+      "add_to_cart went unrecorded on 18 days, so the funnel understated cart conversion by 4.6 points (19.72% vs 24.35%) and made checkout look like it kept 73% of carts instead of 56%.",
+    highlights: [
+      "BigQuery SQL counting distinct sessions per day, country, device and step",
+      "Star schema with a marked date table and DAX measures (CALCULATE, REMOVEFILTERS)",
+      "All-days vs tracked-days comparison that isolates the tracking gap",
+      "Saved as .pbip so the model and DAX are readable on GitHub; refresh pulls data from the repo",
+    ],
+    tech: ["SQL (BigQuery)", "GA4", "Power BI", "DAX", "Power Query"],
+    live: "",
+    code: "https://github.com/mdeleon6/ga4-funnel-powerbi",
+  },
+  {
     title: "Canada Labour Code RAG",
     question: "Can Claude answer questions about the Canada Labour Code, with citations?",
     answer:
